@@ -1,0 +1,40 @@
+{
+  "name": "@ide/app",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Riceball LEE <snowyu.lee@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: run tests from root\" && exit 1",
+    "info:piral": "piral debug --help",
+    "postinstall": "piral declaration",
+    "start": "piral debug",
+    "build": "piral build"
+  },
+  "main": "./src/index.tsx",
+  "typings": "./dist/index.d.ts",
+  "app": "./src/index.html",
+  "devDependencies": {
+    "@ide/core": "workspace:*",
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/react-router": "^5",
+    "@types/react-router-dom": "^5",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-router": "^7",
+    "react-router-dom": "^7",
+    "sass": "^1",
+    "typescript": "~5.7.3"
+  },
+  "dependencies": {
+    "piral": "^1",
+    "piral-containers": "^1"
+  },
+  "importmap": {
+    "imports": {
+      "@ide/core": "."
+    }
+  }
+}
